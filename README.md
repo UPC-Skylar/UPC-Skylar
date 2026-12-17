@@ -5,7 +5,7 @@
   </picture>
 </p>
 
-<h1 align="center">Hi, I'm Jack Roque <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="35"></h1>
+<h1 align="center">Hi, I'm Jack Tello <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="35"></h1>
 
 <p align="center">
   <b>Java Backend Developer</b> &nbsp;·&nbsp; Future Software Architect &nbsp;·&nbsp; Lima, Perú 🇵🇪
