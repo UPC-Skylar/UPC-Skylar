@@ -16,7 +16,6 @@
 
 👨‍💻 &nbsp;I'm actively building my skills to work as a Java Backend Developer\
 🏛 &nbsp;I'm learning Software Architecture: Domain-Driven Design, Clean and Hexagonal Architecture, Microservices and Event-Driven systems\
-🤖 &nbsp;I use Claude Code as my AI pair programmer to build, test and refactor faster\
 💡 &nbsp;I like to explore new technologies and develop software solutions and quick hacks\
 🎓 &nbsp;I'm currently studying Software Engineering at Peruvian University of Applied Sciences (UPC)\
 📚 &nbsp;I was a Junior-level member of the GPC. You can view my Codeforces profile [here](https://codeforces.com/profile/UPC-Skylar)\
